@@ -1,6 +1,6 @@
 # Welcome to the beuthSoundGroup wiki!
 
-* Terminplanung
-* Frontend-Struktur
-* Backend-Struktur
-* Links zu unseren Dokumenten
+* [Terminplanung](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/Terminplanung)
+* [Frontend-Struktur](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/FrontendStruktur)
+* [Backend-Struktur](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/BackendStruktur)
+* [Links zu unseren Dokumenten](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/Links)
