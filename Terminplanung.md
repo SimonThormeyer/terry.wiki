@@ -10,7 +10,7 @@
 * _Montag : 14 Uhr / **SCRUM-Meeting** / Google-Hangouts
 * _Donnerstag : 10:15 Uhr / **SCRUM-Meeting** / Google-Hangouts
 * _Freitag : vor oder nach Projektbesprechung / **SCRUM-Meeting** / Google-Hangouts
-# optionale Termine fuer troobleshooting:
+### optionale Termine fuer troobleshooting:
 * _Dienstag : 10:15 Uhr / **SCRUM-Meeting** / Google-Hangouts
 * _Mittwoch : 10:15 Uhr / **SCRUM-Meeting** / Google-Hangouts
 
