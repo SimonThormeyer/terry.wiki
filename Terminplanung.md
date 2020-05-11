@@ -1,18 +1,18 @@
 # Kommende Termine:
 
-* _Donnerstag, 14.5 :10:15 Uhr / **SCRUM-Meeting** / Google-Hangouts
-* _Freitag, 15.5.: 11:30 Uhr_ / **Gespräch mit Dozenten** / JITSI
-* _Sonntag, 17.5.: 12 Uhr_ / **Abgabe des Prototypen** / Moodle
+* _Donnerstag , 14.5 :10:15 Uhr / **SCRUM-Meeting** / Google-Hangouts
+* _Freitag , 15.5.: 11:30 Uhr_ / **Gespräch mit Dozenten** / JITSI
+* _Sonntag , 17.5.: 12 Uhr_ / **Abgabe des Prototypen** / Moodle
 ------------------------
 * _Freitag, 17.7.:_ / **Abschlusspräsentation** / tba
 
 ## Daily SCRUMs:
-* _Montag: 14 Uhr / **SCRUM-Meeting** / Google-Hangouts
-* _Donnerstag: 10:15 Uhr / **SCRUM-Meeting** / Google-Hangouts
-* _Freitag: vor oder nach Projektbesprechung / **SCRUM-Meeting** / Google-Hangouts
-optionale Termine fuer troobleshooting:
-* _Dienstag: 10:15 Uhr / **SCRUM-Meeting** / Google-Hangouts
-* _Mittwoch: 10:15 Uhr / **SCRUM-Meeting** / Google-Hangouts
+* _Montag : 14 Uhr / **SCRUM-Meeting** / Google-Hangouts
+* _Donnerstag : 10:15 Uhr / **SCRUM-Meeting** / Google-Hangouts
+* _Freitag : vor oder nach Projektbesprechung / **SCRUM-Meeting** / Google-Hangouts
+# optionale Termine fuer troobleshooting:
+* _Dienstag : 10:15 Uhr / **SCRUM-Meeting** / Google-Hangouts
+* _Mittwoch : 10:15 Uhr / **SCRUM-Meeting** / Google-Hangouts
 
 
 ## Semesterplanung:
