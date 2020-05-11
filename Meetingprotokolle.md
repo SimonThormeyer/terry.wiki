@@ -5,4 +5,8 @@
 https://docs.google.com/document/d/1F1gGzL7xUTM9Wx9g4GuKM69BBqvpnr2P1AyV3Cp-DNc/edit?usp=sharing
 
 ---
-### 0. Sprint (11-17.5.)
+### 1. Sprint (18-24.5.)
+---
+### 2. Sprint (25.5-31.5)
+---
+### 3. Sprint (1.6-7.6)
