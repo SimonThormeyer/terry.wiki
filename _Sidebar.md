@@ -2,7 +2,7 @@
 
 * Chantal Butenberg
 * Niklas Kramer
-* Frederic Krüger
+* Frederic Alscher
 * Maluna Menke
 * Malte Mittrowann
 * Luca Pomer
