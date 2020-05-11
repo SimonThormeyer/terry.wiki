@@ -1,4 +1,4 @@
-## 0. Sprint (10-17.5.)
+## 0. Sprint (11-17.5.)
 
 **11.5.SCRUM-Meeting**:
 
