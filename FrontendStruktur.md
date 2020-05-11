@@ -4,3 +4,4 @@
 | --- | --- | :-: |
 | Musikalische Inhalte | Tone.js | / |
 | Visuelle Inhalte | React.js & Three.js | / |
+| Package Manager | yarn | / |
