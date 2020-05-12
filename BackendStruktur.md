@@ -6,3 +6,19 @@
 | Container | Docker | / |
 | JS-Server | Node.js | / |
 | Backend-Server | Flask | / |
+| Tests | Unit-Tests mit Github Actions | / |
+
+<br/>
+
+## Routing
+| Methode | Beschreibung | Route |
+| :-: | --- | --- |
+| **GET** | Suchen nach Projekten mit **User ID** | /projects/<user_ID> |
+| **GET** | Suchen nach Projekten mit **Projekt Name** | /projects/<project_name> |
+| **GET** | Suchen nach Projekten mit **User ID** und **Projekt Name** | /projects/<user_ID>/<project_name> |
+| **POST** | Einfügen in die DB mit **User ID** und **Projekt Name** | /projects/<user_ID>/<project_name> |
+| **DELETE** <br/> (nur für Admins!) | Löschen von bestimmtem **Projekt** mit bestimmter **User ID** | /projects/<user_ID>/<project_name> |
+
+<br/> 
+
+**Achtung!** Routen werden evtl. noch angepasst! 
