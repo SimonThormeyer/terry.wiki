@@ -2,12 +2,12 @@
 
 | Funktion | Tools & Frameworks | Anmerkungen |
 | --- | --- | :-: |
-| Datenbank | MongoDB | / |
+| Datenbank | MongoDB | [Python & MongoDB](https://www.w3schools.com/python/python_mongodb_getstarted.asp) |
 | Container | Docker | / |
 | JS-Server | Node.js | / |
 | Backend-Server | Flask | / |
 | Tests | Unit-Tests mit Github Actions | / |
-| Speicherung | Tones/Midi | http://tonejs.github.io/Midi/ | 
+| Speicherung | Tonejs/Midi | [to JSON](http://tonejs.github.io/Midi/) | 
 
 <br/>
 
