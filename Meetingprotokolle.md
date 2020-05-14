@@ -4,6 +4,10 @@
 
 https://docs.google.com/document/d/1F1gGzL7xUTM9Wx9g4GuKM69BBqvpnr2P1AyV3Cp-DNc/edit?usp=sharing
 
+**14.5.SCRUM-Meeting**:
+
+https://docs.google.com/document/d/10i3b7d81_d3_mhxVaK2KfKIYH2a2zRb6Dvf3PfzQg9g/edit?usp=sharing
+
 ---
 ### 1. Sprint (18-24.5.)
 ---
