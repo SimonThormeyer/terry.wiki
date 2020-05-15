@@ -35,13 +35,14 @@ don't forget to bind 'this' for the function in the constructor.
 for the single steep look at the above description. 
 
 # Menu Component (Class)
+- menu.js in src/frontend/component/menu.js
 - Menu consists of four svg-Icons 
 - the click on an icon triggers two functions
 
 - handleClick() => The state is changed by toggle active SVG icon
 
 Buttons call respective music functions, which are imported from App.js
-a. play/pausebutton => playFunction()
-b. random/pausebutton => randomFunction()
-c. loop/stopbutton => loopFunction()
-d. record/stopbutton => recordFunction()
+1. play/pausebutton => playFunction()
+2. random/pausebutton => randomFunction()
+3. loop/stopbutton => loopFunction()
+4. record/stopbutton => recordFunction()
