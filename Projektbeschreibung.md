@@ -6,3 +6,5 @@ Ein **Klangbett** gibt dabei den musikalischen Kontext, indem es einen musikalis
 So finden unerfahrene NutzerInnen einen spielerischen Zugang zu Musik. Musikalisch erfahrene hingegen können die App als unkonventionelles, experimentelles Inspirationsmittel verwenden.
 
 Für spätere Versionen sind das **Exportieren, Teilen und Speichern** der erzeugten Kreationen, die Möglichkeit zum **Einstellen des musikalischen Kontextes (Skalen und Tonauswahl)** für erfahrene NutzerInnen, die Integration von **Computer- und MIDI-Keyboards als Eingabe-Interface**, das Hinzufügen von zuschaltbaren und editierbaren **rhythmischen Elementen, Metren und/oder Schlagzeug-Beats** und die **Automation der Eingaben**, sodass der Computer Musik zum Meditieren, Arbeiten etc. selbst erzeugt, geplant.
+
+[Prototype](https://drive.google.com/file/d/1gm64TbXG5aPSyDNHDO_jUL-H9dWNx2wp/view?usp=sharing)
