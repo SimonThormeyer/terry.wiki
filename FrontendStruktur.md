@@ -33,3 +33,15 @@ don't forget to bind 'this' for the function in the constructor.
 1. let the child move the data to the parent.
 2. give the data from the parent to the child.
 for the single steep look at the above description. 
+
+# Menu Component (Class)
+- Menu consists of four svg-Icons 
+- the click on an icon triggers two functions
+
+- handleClick() => The state is changed by toggle active SVG icon
+
+Buttons call respective music functions, which are imported from App.js
+a. play/pausebutton => playFunction()
+b. random/pausebutton => randomFunction()
+c. loop/stopbutton => loopFunction()
+d. record/stopbutton => recordFunction()
