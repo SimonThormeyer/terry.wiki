@@ -1,9 +1,6 @@
 # Kommende Termine:
 
-* _Donnerstag, 14.5. : 10:15 Uhr_ / **SCRUM-Meeting** / Google-Hangouts
-* _Freitag, 15.5. : 12:30 Uhr_ / **Gespräch mit Dozenten** / JITSI
-* _Freitag, 15.5. : 13:30 Uhr_ / **SCRUM-Meeting**(Sprintplanung)/ Google-Hangouts
-* _Sonntag, 17.5. : 12 Uhr_ / **Abgabe des Prototypen** / Moodle
+* _Montag, 18.5. : 14 Uhr_ / **SCRUM-Meeting** / Google-Hangouts
 ------------------------
 * _Freitag, 17.7. :_ / **Abschlusspräsentation** / tba
 
