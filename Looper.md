@@ -28,6 +28,6 @@
 | --- | :-: |
 | [setTimeout()](https://www.w3schools.com/jsref/met_win_settimeout.asp) | JavaScript | 
 
-**Erster Entwurf:**
+# Erster Entwurf:
 
 https://docs.google.com/document/d/1t5F3iXlOfkLrJ-d09OTA2bPz7eDFXjoogB9E4JbV9X4/edit
