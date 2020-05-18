@@ -10,6 +10,9 @@ https://docs.google.com/document/d/10i3b7d81_d3_mhxVaK2KfKIYH2a2zRb6Dvf3PfzQg9g/
 
 ---
 ### 1. Sprint (18-24.5.)
+**18.5.SCRUM-Meeting**:
+
+
 ---
 ### 2. Sprint (25.5-31.5)
 ---
