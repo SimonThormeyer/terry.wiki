@@ -1,6 +1,6 @@
 # Kommende Termine:
 
-* _Montag, 18.5. : 14 Uhr_ / **SCRUM-Meeting** / Google-Hangouts
+* _Donnerstag, 21.5. : 10:15 Uhr_ / **SCRUM-Meeting** / Google-Hangouts
 ------------------------
 * _Freitag, 17.7. :_ / **Abschlusspräsentation** / tba
 
