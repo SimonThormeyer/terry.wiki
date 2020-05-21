@@ -79,12 +79,12 @@ Als Entwickler will ich einen speicherbaren Zustand der WebApp haben, sodass ich
 
 Prio3:
 
-[Harmonie-Parameter #8] (https://github.com/SimonThormeyer/beuthSoundGroup/issues/8)
+[Harmonie-Parameter #8](https://github.com/SimonThormeyer/beuthSoundGroup/issues/8)
 
 Prio4:
 
-[Loops muten/löschen #21] (https://github.com/SimonThormeyer/beuthSoundGroup/issues/21)
+[Loops muten/löschen #21](https://github.com/SimonThormeyer/beuthSoundGroup/issues/21)
 
 Prio10:
 
-[Deployment #23] (https://github.com/SimonThormeyer/beuthSoundGroup/issues/23)
+[Deployment #23](https://github.com/SimonThormeyer/beuthSoundGroup/issues/23)
