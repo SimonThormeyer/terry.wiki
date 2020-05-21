@@ -27,9 +27,9 @@ Functions that should be available globally can be a value of the GlobalState as
 to keep track of all accessors for each part of the state we list below each part of the GlobalState Object with its listeners and modifiers and the reason thais variable needs to be global
 
 | variable name | initial state | listeners | modifiers | why global? |
-| --- | --- | --- | --- |:-: |
+| --- | --- | --- | --- |:-- |
 | listeningLooper | `undefined` | App, menu | menu | menu creates each listening looper, canvas accesses it when adding events |
-| nextLooperID | `1` | menu | menu | ? |
+| nextLooperID | `1` | menu | menu | no reason so far, move to local useState(1) in menu asap |
 | runningLoopers | `new Map()` | App, menu | App, menu | menu adds new loopers to Map, App needs to keep track of all running loopers |
 | musicCtrl | `new MusicCtrl()` | App, menu | | App triggers tone, menu assigns musicCtrl to looper when creating looper |
 
