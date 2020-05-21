@@ -11,16 +11,30 @@
 How Components share information from one to another:
 
 ## Global State
-The way we decided to manage information that needs to be shared from now on, using the custom Hook [useGlobalState](https://www.npmjs.com/package/react-hooks-global-state)
+The way we decided to manage information that needs to be shared between components from now on, using the custom Hook [useGlobalState](https://www.npmjs.com/package/react-hooks-global-state)
 
-### USED LIKE THIS IN ANY FUNCTIONAL COMPONENT
- ============================================================
- import { useGlobalState } from "../GlobalState"
- [variableName, setVariable] = useGlobalState('variableName')
- ============================================================
- now you can access the state content unter variableName and update it with setVariable(newValue)
- important: all components using the state (like shown above) will be listerners to this variable and re-render on update!
- Functions that should be available globally can be part of the GlobalState as well.
+### Usage   
+usable in any functional component like this
+
+` import { useGlobalState } from "../GlobalState"`  
+ `[variableName, setVariable] = useGlobalState('variableName')`  
+
+using that code, you can access the state content unter `variableName` and update it with `setVariable(newValue)`  
+**note**: all components using the state (like shown above) will be listerners to this variable and re-render on update, no matter what component updated it!  
+Functions that should be available globally can be a value of the GlobalState as well.
+
+### the state Object
+to keep track of all accessors for each part of the state we list below each part of the GlobalState Object with its listeners and modifiers and the reason thais variable needs to be global
+
+| variable name | initial state | listeners | modifiers | why global? |
+| --- | --- | --- | --- |:-: |
+| listeningLooper | `undefined` | App, menu | menu | menu creates each listening looper, canvas accesses it when adding events |
+| nextLooperID | `1` | menu | menu | ? |
+| runningLoopers | `new Map()` | App, menu | App, menu | menu adds new loopers to Map, App needs to keep track of all running loopers |
+| musicCtrl | `new MusicCtrl()` | App, menu | | App triggers tone, menu assigns musicCtrl to looper when creating looper |
+
+
+------
 
 **Parent to Child :** 
 1. give the parent the value preferably in the constructor. If necessary in the state. 
