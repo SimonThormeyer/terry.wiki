@@ -68,6 +68,10 @@ Als EntwicklerIn will ich eine Verbindung vom Frontend zum Backend über eine Re
 
 ### Sprint-Backlog:
 Prio???:
+[Save-Action Overlay #71](https://github.com/SimonThormeyer/beuthSoundGroup/issues/71)
+
+As an User, I want to have an overlay or a dialog for saving my projoct or to download it.
+
 
 
 
@@ -76,6 +80,17 @@ Prio1:
 [speicherbarer Zustand #4](https://github.com/SimonThormeyer/beuthSoundGroup/issues/4):
 
 Als Entwickler will ich einen speicherbaren Zustand der WebApp haben, sodass ich den Überblick über die Daten und Logik in der App behalte.
+
+Prio2:
+
+[Effekt-Punkte/Effektparameter #69](https://github.com/SimonThormeyer/beuthSoundGroup/issues/69)
+
+As an user, I want to use effectpoints to change effects in the looper.
+
+
+[Interactive Looper #70](https://github.com/SimonThormeyer/beuthSoundGroup/issues/)
+
+As an user, I want to use effectpoints to change effects in the looper.
 
 Prio3:
 
