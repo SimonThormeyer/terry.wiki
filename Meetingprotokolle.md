@@ -15,6 +15,7 @@ https://docs.google.com/document/d/10i3b7d81_d3_mhxVaK2KfKIYH2a2zRb6Dvf3PfzQg9g/
 https://docs.google.com/document/d/1omNNHDfRjHMeSUGojfsbQqJfAR0Lg6PKr7NCuuMKoDc/edit?usp=sharing
 
 **21.5.SCRUM-Meeting**:
+
 https://docs.google.com/document/d/1vVSSaBiwwEwEy3mYp7QAm2dpbwflxcQ1VYAysvbplng/edit?usp=sharing
 
 ---
