@@ -88,9 +88,9 @@ Prio2:
 As an user, I want to use effectpoints to change effects in the looper.
 
 
-[Interactive Looper #70](https://github.com/SimonThormeyer/beuthSoundGroup/issues/)
+[Interactive Looper #70](https://github.com/SimonThormeyer/beuthSoundGroup/issues/70)
 
-As an user, I want to use effectpoints to change effects in the looper.
+As a developer, I want the looper-component to interact with the canvas, so that ein can capture events.
 
 Prio3:
 
