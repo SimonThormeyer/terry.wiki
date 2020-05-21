@@ -10,6 +10,18 @@
 # Component Structure 
 How Components share information from one to another:
 
+## Global State
+The way we decided to manage information that needs to be shared from now on, using the custom Hook [useGlobalState](https://www.npmjs.com/package/react-hooks-global-state)
+
+### USED LIKE THIS IN ANY FUNCTIONAL COMPONENT
+ ============================================================
+ import { useGlobalState } from "../GlobalState"
+ [variableName, setVariable] = useGlobalState('variableName')
+ ============================================================
+ now you can access the state content unter variableName and update it with setVariable(newValue)
+ important: all components using the state (like shown above) will be listerners to this variable and re-render on update!
+ Functions that should be available globally can be part of the GlobalState as well.
+
 **Parent to Child :** 
 1. give the parent the value preferably in the constructor. If necessary in the state. 
 `this.valueParentToChild="Value From Parent to Child";`
@@ -41,7 +53,7 @@ for the single steep look at the above description.
 
 - handleClick() => The state is changed by toggle active SVG icon
 
-Buttons call respective music functions, which are imported from App.js
+Buttons call respective music functions
 1. play/pausebutton => playFunction()
 2. random/pausebutton => randomFunction()
 3. loop/stopbutton => loopFunction()
