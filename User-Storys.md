@@ -76,8 +76,9 @@ As an User, I want to have an overlay or a dialog for saving my projoct or to do
 
 As an User, i want to export my project as a wave or mp3 file, to save my project on my computer.
 
+[Write own Synth Engine with ToneJS #73](https://github.com/SimonThormeyer/beuthSoundGroup/issues/73)
 
-
+As a Developer, I want create my own synth engine to tailor the sound to my specific needs
 
 Prio1: 
 
