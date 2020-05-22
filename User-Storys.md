@@ -65,7 +65,7 @@ Als BenutzerIn will ich das der Systemzustand visuell abgebildet ist, damit ich 
 
 
 
-### Sprint-Backlog:
+### Backlog:
 Prio???:
 
 [Save-Action Overlay #71](https://github.com/SimonThormeyer/beuthSoundGroup/issues/71)
