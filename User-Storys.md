@@ -43,7 +43,13 @@ Als EntwicklerIn möchte ich ein Entwurf fuer den Looper haben um eine Uebersich
 
 Als Entwickler wollen wir Docker-Container verwenden, damit wir Betriebssystem-unabhängig und ohne manuelles Installieren von Packages programmieren und arbeiten können.
 
+[Soundbett #7](https://github.com/SimonThormeyer/beuthSoundGroup/issues/7)
 
+Als BenutzerIn will ich ein Soundbett ein- und ausschlaten können, um bestimmen zu können, ob ich einen musikalischen Hintergrund haben möchte oder nicht.
+
+[ Backend - RestApi #40 ](https://github.com/SimonThormeyer/beuthSoundGroup/issues/40)
+
+Als EntwicklerIn will ich eine Verbindung vom Frontend zum Backend über eine Rest-Schnittstelle haben, um Musikprojekte in einer Datenbank speichern zu können.
 
 ***
 
@@ -57,13 +63,6 @@ Als Entwickler wollen wir Docker-Container verwenden, damit wir Betriebssystem-u
 
 Als BenutzerIn will ich das der Systemzustand visuell abgebildet ist, damit ich visuelles wie Feedback für meine Eingaben bekomme.
 
-[Soundbett #7](https://github.com/SimonThormeyer/beuthSoundGroup/issues/7)
-
-Als BenutzerIn will ich ein Soundbett ein- und ausschlaten können, um bestimmen zu können, ob ich einen musikalischen Hintergrund haben möchte oder nicht.
-
-[ Backend - RestApi #40 ](https://github.com/SimonThormeyer/beuthSoundGroup/issues/40)
-
-Als EntwicklerIn will ich eine Verbindung vom Frontend zum Backend über eine Rest-Schnittstelle haben, um Musikprojekte in einer Datenbank speichern zu können.
 
 
 ### Sprint-Backlog:
