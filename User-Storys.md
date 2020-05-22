@@ -80,6 +80,10 @@ As an User, i want to export my project as a wave or mp3 file, to save my projec
 
 As a Developer, I want create my own synth engine to tailor the sound to my specific needs
 
+[See the Lopper circles on the canvas #74](https://github.com/SimonThormeyer/beuthSoundGroup/issues/74)
+
+As a User, I want to see the loops on the screen
+
 Prio1: 
 
 [speicherbarer Zustand #4](https://github.com/SimonThormeyer/beuthSoundGroup/issues/4):
