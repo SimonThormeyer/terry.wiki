@@ -72,6 +72,10 @@ Prio???:
 
 As an User, I want to have an overlay or a dialog for saving my projoct or to download it.
 
+[Audio Export #72](https://github.com/SimonThormeyer/beuthSoundGroup/issues/72)
+
+As an User, i want to export my project as a wave or mp3 file, to save my project on my computer.
+
 
 
 
