@@ -1,12 +1,14 @@
 # Kommende Termine:
 
-* _Donnerstag, 21.5. : 10:15 Uhr_ / **SCRUM-Meeting** / Google-Hangouts
+* _MIttwoch, 27.5. : Doodle (Telegram)_ / **SCRUM-Meeting** / Google-Hangouts
+* _Donnerstag, 28.5. : 10:15 Uhr_ / **SCRUM-Meeting** / Google-Hangouts
 ------------------------
 * _Freitag, 17.7. :_ / **Abschlusspräsentation** / tba
 
 ## Daily SCRUMs:
 * _Montag : 14 Uhr_ / **SCRUM-Meeting** / Google-Hangouts
 * _Donnerstag : 10:15 Uhr_ / **SCRUM-Meeting** / Google-Hangouts
+* _Freitag : 12:30 Uhr_ / **Projektbesprechung** / Jitsi
 * _Freitag : vor oder nach Projektbesprechung_ / **SCRUM-Meeting/Sprintplanung** / Google-Hangouts
 ### optionale Termine fuer troobleshooting:
 * _Dienstag : 10:15 Uhr_ / **SCRUM-Meeting** / Google-Hangouts
