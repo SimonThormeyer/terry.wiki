@@ -20,5 +20,10 @@ https://docs.google.com/document/d/1vVSSaBiwwEwEy3mYp7QAm2dpbwflxcQ1VYAysvbplng/
 
 ---
 ### 2. Sprint (25.5-31.5)
+**25.5.SCRUM-Meeting**:
+https://docs.google.com/document/d/1LlC1InFBgx8C9hnhr2npQHFfC_kbmrR91lUI87sWhDU/edit?usp=sharing
+
+
+
 ---
 ### 3. Sprint (1.6-7.6)
