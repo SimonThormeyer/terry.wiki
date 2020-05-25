@@ -17,7 +17,7 @@ The way we decided to manage information that needs to be shared between compone
 usable in any functional component like this
 
 ` import { useGlobalState } from "../GlobalState"`  
- `[variableName, setVariable] = useGlobalState('variableName')`  
+ `const [variableName, setVariable] = useGlobalState('variableName')`  
 
 using that code, you can access the state content unter `variableName` and update it with `setVariable(newValue)`  
 **note**: all components using the state (like shown above) will be listerners to this variable and re-render on update, no matter what component updated it!  
