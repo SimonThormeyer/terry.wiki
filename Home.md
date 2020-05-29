@@ -6,6 +6,7 @@
 * [Terminplanung](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/Terminplanung)
 * [Frontend-Struktur](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/FrontendStruktur)
 * [Backend-Struktur](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/BackendStruktur)
+* [Global State](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/Global-State)
 * [Looper](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/Looper)
 * [Docker Cheatsheet](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/Docker-Cheatsheet)
 * [Meeting-Protokolle](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/Meetingprotokolle)
