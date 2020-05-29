@@ -15,6 +15,7 @@ How Components share information from one to another:
 The way we decided to manage information that needs to be shared between components from now on    
 
 [Wiki Global State](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/Global-State)
+
 ------
 
 **Parent to Child :** 
