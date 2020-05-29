@@ -33,6 +33,8 @@ to keep track of all accessors for each part of the state we list below each par
 | runningLoopers | `new Map()` | App, menu | App, menu | menu adds new loopers to Map, App needs to keep track of all running loopers |
 | musicCtrl | `new MusicCtrl()` | App, menu | | App triggers tone, menu assigns musicCtrl to looper when creating looper |
 
+### Persistence 
+[react-global State docs](https://github.com/dai-shi/react-hooks-global-state/wiki/Persistence)
 
 ------
 
