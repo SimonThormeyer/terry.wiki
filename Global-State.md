@@ -9,7 +9,7 @@ using that code, you can access the state content unter `variableName` and updat
 Functions that should be available globally can be a value of the GlobalState as well.
 
 # the state Object
-to keep track of all accessors for each part of the state we list below each part of the GlobalState Object with its listeners and modifiers and the reason thais variable needs to be global
+to keep track of all accessors for each part of the state we list below each part of the GlobalState Object with its listeners and modifiers and the reason this variable needs to be global
 
 | variable name | initial state | listeners | modifiers | why global? |
 | --- | --- | --- | --- |:-- |
