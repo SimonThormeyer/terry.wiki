@@ -1,5 +1,7 @@
 # Welcome to the beuthSoundGroup wiki!
 
+[Hier ist die Live-Demo des aktuellen Entwicklungsstands!](http://80.190.117.183:3000/)
+
 ## Inhaltsverzeichnis
 
 * [Projektbeschreibung](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/Projektbeschreibung)
