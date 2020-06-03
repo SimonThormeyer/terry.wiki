@@ -19,4 +19,41 @@ to keep track of all accessors for each part of the state we list below each par
 | musicCtrl | `new MusicCtrl()` | App, menu | | App triggers tone, menu assigns musicCtrl to looper when creating looper |
 
 # Persistence 
-[react-global State docs](https://github.com/dai-shi/react-hooks-global-state/wiki/Persistence)
+## The JSON that is sent to the Flask API
+
+An example of a state with 1 looper including 2 events being exported  
+Note: The JSON's content may be changed in future versions
+
+```json
+{
+  "loopers": [
+    {
+      "duration": 1310,
+      "muted": false,
+      "events": [
+        {
+          "timestamp": 3954,
+          "type": "canvasClick",
+          "x": 0.39791666666666664,
+          "y": 0.6329866270430906,
+          "id": 1,
+          "time": 39
+        },
+        {
+          "timestamp": 4323,
+          "type": "canvasClick",
+          "x": 0.5072916666666667,
+          "y": 0.3313521545319465,
+          "id": 2,
+          "time": 408
+        }
+      ],
+      "stopped": false,
+      "playStartTime": 5044,
+      "pauseTime": 0,
+      "currentTime": 181
+    }
+  ]
+}
+```
+
