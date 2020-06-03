@@ -22,7 +22,7 @@ to keep track of all accessors for each part of the state we list below each par
 ## The JSON that is sent to the Flask API
 
 An example of a state with 1 looper including 2 events being exported  
-Note: The JSON's content may be changed in future versions
+Note: The JSON's content may be changed in future versions, as the position of effect spheres and information about current canvas and available canvases are added
 
 ```json
 {
