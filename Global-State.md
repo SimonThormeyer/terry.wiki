@@ -61,6 +61,7 @@ Note: The JSON's content may be changed in future versions, as the position of e
 
 ```json
 {
+    "currentCanvas": 0,
     "canvases": [
         {
             "id": 0,
