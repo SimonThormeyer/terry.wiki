@@ -94,12 +94,10 @@ Note: The JSON's content may be changed in future versions, as the position of e
                     },
                     "noteLengthOptions": {
                         "?": 0
-                    }
-                    ,
+                    },
                     "....and more": {
                         "?": 0
                     }
-
                 }
             }
         }
