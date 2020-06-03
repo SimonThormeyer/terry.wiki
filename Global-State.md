@@ -31,6 +31,10 @@ Note: The JSON's content may be changed in future versions, as the position of e
       "canvasId": 0,
       "duration": 1310,
       "muted": false,
+      "stopped": false,
+      "playStartTime": 5044,
+      "pauseTime": 0,
+      "currentTime": 181,
       "events": [
         {
           "timestamp": 3954,
@@ -48,11 +52,7 @@ Note: The JSON's content may be changed in future versions, as the position of e
           "id": 2,
           "time": 408
         }
-      ],
-      "stopped": false,
-      "playStartTime": 5044,
-      "pauseTime": 0,
-      "currentTime": 181
+      ]
     }
   ]
 }
