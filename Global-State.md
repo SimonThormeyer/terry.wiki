@@ -57,3 +57,54 @@ Note: The JSON's content may be changed in future versions, as the position of e
 }
 ```
 
+### Proposal for Canvases part
+
+```json
+{
+    "canvases": [
+        {
+            "id": 0,
+            "color": "0x9EC2E3",
+            "effectSphere": {
+                "x": 0,
+                "y": 0
+            },
+            "synthSphere": {
+                "x": -10,
+                "y": 0
+            },
+            "musicSphere": {
+                "x": 10,
+                "y": 0
+            },
+            "musicCtrl": {
+                "isomorphicLayout": {
+                    "?": 0
+                },
+                "synthAndEffects": {
+                    "delay": {
+                        "?": 0
+                    },
+                    "filter": {
+                        "?": 0
+                    },
+                    "limiter": {
+                        "?": 0
+                    },
+                    "noteLengthOptions": {
+                        "?": 0
+                    }
+                    ,
+                    "....and more": {
+                        "?": 0
+                    }
+
+                }
+            }
+        }
+    ]
+}
+```
+
+
+
