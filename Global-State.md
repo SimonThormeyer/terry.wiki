@@ -28,6 +28,7 @@ Note: The JSON's content may be changed in future versions, as the position of e
 {
   "loopers": [
     {
+      "canvasId: 0,
       "duration": 1310,
       "muted": false,
       "events": [
