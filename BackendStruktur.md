@@ -15,6 +15,7 @@
 | Methode | Beschreibung | Route | Body |
 | :-: | --- | --- | :-: |
 | **GET** | mini-Test | /projects/test | / |
+| **GET** | Alle Projekte von allen Usern | /projects/all | / |
 | **GET** | Suchen nach Projekten mit **User ID** | /projects/user/<user_ID> | / |
 | **GET** | Suchen nach Projekten mit **Projekt Name** | /projects/project/<project_name> | / |
 | **GET** | Suchen nach Projekten mit **User ID** und **Projekt Name** | /projects/user/<user_ID>/project/<project_name> | / |
