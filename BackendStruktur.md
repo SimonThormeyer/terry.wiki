@@ -11,6 +11,18 @@
 
 <br/>
 
+## MongoDB
+| Field | Type | Limit |
+| --- | --- | :-: |
+| user_ID | String | 5 |
+| project_name | String | 255 |
+| project | JSON | / |
+
+User can not have projects with duplicate project_name
+
+<br/>
+
+
 ## Routing
 | Methode | Beschreibung | Route | Body |
 | :-: | --- | --- | :-: |
