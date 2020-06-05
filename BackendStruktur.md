@@ -18,7 +18,7 @@
 | project_name | String | 255 |
 | project | JSON | / |
 
-User can not have projects with duplicate project_name
+**User can not have projects with duplicate _project_name_!**
 
 <br/>
 
