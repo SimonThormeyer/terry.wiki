@@ -6,6 +6,10 @@
 | Visuelle Inhalte | React.js & Three.js | / |
 | Package Manager | yarn | / |
 
+## KeyDown Events
+
+- [x] **Space** starts/stops Looprecord
+- [x] **Number Keys** (1-9) mutes/unmuted Looper with id (1-9)
 
 # Component Structure 
 How Components share information from one to another:
