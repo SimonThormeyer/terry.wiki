@@ -29,3 +29,10 @@ https://docs.google.com/document/d/1LlC1InFBgx8C9hnhr2npQHFfC_kbmrR91lUI87sWhDU/
 ### 3. Sprint (1.6-7.6)
 **SCRUM-Meetings**:
 https://docs.google.com/document/d/1LDqgt3jSQWMarl3UVzeqjfpLg3TXvF2GxxkmC56S6U4/edit
+
+
+
+---
+### 4. Sprint (8.6.-14.6.)
+**SCRUM-Meeting**:
+https://docs.google.com/document/d/1LDqgt3jSQWMarl3UVzeqjfpLg3TXvF2GxxkmC56S6U4/edit?usp=sharing
