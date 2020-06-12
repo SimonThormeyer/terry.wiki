@@ -29,7 +29,7 @@
 | Methode | Beschreibung | Route | Body | Respond 200 | Respond 400| 
 | :-: | --- | --- | :-: | :-: | :-: |
 | **GET** | mini-Test | /projects/test | / | JSON | / | 
-| **GET** | Alle Projekte von allen Usern | /projects/all | / | JSON (can be empty list) | / | 
+| **GET** | Alle Projekte von allen Usern mit/ohne limit | /projects/all?limit=<limit> | / | JSON (can be empty list) | / | 
 | **GET** | Suchen nach Projekten mit **User ID** | /projects/user/<user_ID> | / | JSON (can be empty list) | / | 
 | **GET** | Suchen nach Projekten mit **Projekt Name** | /projects/project/<project_name> | / | JSON (can be empty list) | / | 
 | **GET** | Suchen nach Projekten mit **User ID** und **Projekt Name** | /projects/user/<user_ID>/project/<project_name> | / | JSON (can be empty list) | / | 
