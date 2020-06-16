@@ -20,11 +20,11 @@
 
 * **Bis 17.5.:** Schaffung der Grundlage zum Programmieren & erster Prototyp / **erster Meilenstein**
 * **Bis 24.5.: 1. Sprint** → Klickbare Eingabefläche mit audiovisuellem Feedback / _einfache MIDI-Sound-Ausgabe_
-* **Bis 31.5.: 2. Sprint** → Looper / _Synthesizer-Tonausgabe_
+* **Bis 31.5.: 2. Sprint** → Notes Looper / _Synthesizer-Tonausgabe_
 * **Bis 7.6.: 3. Sprint** → Lauffähige Version 0.1.0 / _Synthesizer-Tonausgabe mit Filtern, Effekten & verschiedenen Skalen_ / **zweiter Meilenstein**
 * **Bis 14.6.: 4. Sprint** → Speicherbarer Zustand und Zugriff auf Datenbank
-* **Bis 21.6.: 5. Sprint** → tba
-* **Bis 28.6.: 6. Sprint** → tba
-* **Bis 5.7.: 7. Sprint** → tba
-* **Bis 12.7.: 8. Sprint** → tba
+* **Bis 21.6.: 5. Sprint** → Help Overlay und Speichern und Laden der Projekte in und aus der Datenbank
+* **Bis 28.6.: 6. Sprint** → Multitracking & Dots Looper
+* **Bis 5.7.: 7. Sprint** → Implementierung der letzten Features
+* **Bis 12.7.: 8. Sprint** → Bugfixing und Deployment (keine neuen Features)
 * **Bis 17.7.: Finalisierung der Abgabe** → Abschluss-Präsentation
