@@ -69,4 +69,27 @@ RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
 </br>
 
 **after updating files**
-```service apache reload``` 
+</br>
+
+
+```sudo a2enmod proxy``` 
+</br>
+
+
+```sudo a2enmod proxy_http``` 
+</br>
+
+
+```sudo a2enmod proxy_balancer``` 
+</br>
+
+
+```sudo a2enmod lbmethod_byrequests``` 
+</br>
+
+
+```sudo a2enmod proxy_connect``` 
+</br>
+
+
+```sudo service apache2 restart```
