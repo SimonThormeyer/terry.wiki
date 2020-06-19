@@ -46,39 +46,13 @@
 
 
 <table>
-<tr>
-
-<th>
-Methode
-</th>
-
-<th>
-Beschreibung
-</th>
-<th>
-Route
-</th>
-<th>
-Body
-</th>
-<th>
-Respond 200
-</th>
-<th>
-Respond 400
-</th>
-<th>
-Respond Body
-</th>
-
+<tr> 
+<th> Methode </th> <th>Beschreibung</th><th>Route</th><th>Body</th><th>Respond 200</th><th>Respond 400</th><th>Respond Body</th>
 </tr>
 
 <tr>
-
 <td>
-<pre>
-<br/><br/><br/>200<br/><br/><br/><br/><br/>400<br/>
-</pre>
+<pre>**GET**</pre>
 </td>
 
 <td>
