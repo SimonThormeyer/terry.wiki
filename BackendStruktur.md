@@ -47,7 +47,7 @@
 
 <table>
 <tr> 
-<th> Methode </th> <th>Beschreibung</th><th>Route</th><th>Body</th><th>Respond 200</th><th>Respond 400</th><th>Respond Body</th>
+<th> Methode </th> <th>Beschreibung</th><th>Route</th><th>Respond Body</th><th>Respond 200</th><th>Respond 400</th><th>Request Body</th>
 </tr>
 
 <!-- 1.Row mini-Test -->
@@ -58,12 +58,6 @@
 <td><pre>mini-Test </pre></td>
 <!-- Route-->
 <td><pre>/projects/test</pre></td>
-<!--Body-->
-<td><pre>  </pre></td>
-<!--Respond 200-->
-<td><pre>JSON</pre></td>
-<!--Respond 400-->
-<td><pre>  </pre></td>
 <!--Respond Body-->
 <td><pre>
 
@@ -73,29 +67,12 @@
 
 </pre></td>
 </tr>
-
-<!-- 2.Row mini-Test -->
-<tr>
-<!-- Methode-->
-<td><pre>**GET**</pre></td>
-<!-- Beschreibung-->
-<td><pre>mini-Test </pre></td>
-<!-- Route-->
-<td><pre>/projects/test</pre></td>
-<!--Body-->
-<td><pre>  </pre></td>
 <!--Respond 200-->
 <td><pre>JSON</pre></td>
 <!--Respond 400-->
 <td><pre>  </pre></td>
-<!--Respond Body-->
-<td><pre>
-
-```yaml
-  {'Res': 'DBTest was successful!'}
-```
-
-</pre></td>
+<!--Request Body-->
+<td><pre>  </pre></td>
 </tr>
 
 <!-- 2.Row mini-Test -->
@@ -106,12 +83,31 @@
 <td><pre>mini-Test </pre></td>
 <!-- Route-->
 <td><pre>/projects/test</pre></td>
-<!--Body-->
-<td><pre>  </pre></td>
+<!--Respond Body-->
+<td><pre>
+
+```yaml
+  {'Res': 'DBTest was successful!'}
+```
+
+</pre></td>
 <!--Respond 200-->
 <td><pre>JSON</pre></td>
 <!--Respond 400-->
 <td><pre>  </pre></td>
+<!--Request Body-->
+<td><pre>  </pre></td>
+</tr>
+</tr>
+
+<!-- 2.Row mini-Test -->
+<tr>
+<!-- Methode-->
+<td><pre>**GET**</pre></td>
+<!-- Beschreibung-->
+<td><pre>mini-Test </pre></td>
+<!-- Route-->
+<td><pre>/projects/test</pre></td>
 <!--Respond Body-->
 <td><pre>
 
@@ -123,13 +119,7 @@
     "self": "/projects/user/tuse2/project/testproject2"
   }, 
   "project_data": {
-    "events": [
-      "time1", 
-      "time2", 
-      "time3"
-    ], 
-    "loop": "first", 
-    "starttime": 30
+    ...
   }, 
   "project_name": "testproject2", 
   "timestamp": "19.06.2020, 13:26:10", 
@@ -138,6 +128,12 @@
 ```
 
 </pre></td>
+<!--Respond 200-->
+<td><pre>JSON</pre></td>
+<!--Respond 400-->
+<td><pre>  </pre></td>
+<!--Request Body-->
+<td><pre>  </pre></td>
 </tr>
 
 <!-- 3.Row mini-Test -->
@@ -204,12 +200,6 @@
 <td><pre>mini-Test </pre></td>
 <!-- Route-->
 <td><pre>/projects/all</pre></td>
-<!--Body-->
-<td><pre>  </pre></td>
-<!--Respond 200-->
-<td><pre>JSON (can be empty list)</pre></td>
-<!--Respond 400-->
-<td><pre>  </pre></td>
 <!--Respond Body-->
 <td><pre>
 
@@ -257,6 +247,13 @@
 ```
 
 </pre></td>
+</tr>
+<!--Respond 200-->
+<td><pre>JSON (can be empty list)</pre></td>
+<!--Respond 400-->
+<td><pre>  </pre></td>
+<!--Request Body-->
+<td><pre></pre></td>
 </tr>
 
 </table>
