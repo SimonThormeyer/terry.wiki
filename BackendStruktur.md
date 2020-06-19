@@ -100,7 +100,7 @@
 </tr>
 </tr>
 
-<!-- 2.Row mini-Test -->
+<!-- 3.Row mini-Test -->
 <tr>
 <!-- Methode-->
 <td><pre>**GET**</pre></td>
@@ -136,63 +136,8 @@
 <td><pre>  </pre></td>
 </tr>
 
-<!-- 3.Row mini-Test -->
-<tr>
-<!-- Methode-->
-<td><pre>**GET**</pre></td>
-<!-- Beschreibung-->
-<td><pre>mini-Test </pre></td>
-<!-- Route-->
-<td><pre>/projects/test</pre></td>
-<!--Body-->
-<td><pre>  </pre></td>
-<!--Respond 200-->
-<td><pre>JSON</pre></td>
-<!--Respond 400-->
-<td><pre>  </pre></td>
-<!--Respond Body-->
-<td><pre>
 
-```yaml
-  {
-  "items": [
-    {
-      "_id": "2020-06-19T04:31:19.068782+02:00", 
-      "_links": {
-        "owner": "/projects/user/testuser1", 
-        "self": "/projects/user/testuser1/project/testproject1"
-      }, 
-      "project_data": {
-        ...
-      }, 
-      "project_name": "testproject1", 
-      "timestamp": "19.06.2020, 04:31:19", 
-      "user_ID": "testuser1"
-    }, 
-    {
-      "_id": "2020-06-19T04:31:19.129774+02:00", 
-      "_links": {
-        "owner": "/projects/user/testuser2", 
-        "self": "/projects/user/testuser2/project/testproject1"
-      }, 
-      "project_data": {
-        ...
-      }, 
-      "project_name": "testproject1", 
-      "timestamp": "19.06.2020, 04:31:19", 
-      "user_ID": "testuser2"
-    }, 
-    ...
-  ]
-
-}
-
-```
-
-</pre></td>
-</tr>
-
-<!-- 4.Row mini-Test -->
+<!-- 3.Row Get_all_Projects -->
 <tr>
 <!-- Methode-->
 <td><pre>**GET**</pre></td>
