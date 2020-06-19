@@ -26,14 +26,17 @@
 ## Routing 
 **please scroll horizontal**
  
-| Methode | Beschreibung | Route | Body | Respond 200 | Respond 400| 
-| :-: | --- | --- | :-: | :-: | :-: |
-| **GET** | mini-Test | /projects/test | / | JSON | / | 
-| **GET** | Alle Projekte von allen Usern | /projects/all | / | JSON (can be empty list) | / | 
-| **GET** | Suchen nach Projekten mit **User ID** | /projects/user/<user_ID> | / | JSON (can be empty list) | / | 
-| **GET** | Suchen nach Projekten mit **Projekt Name** | /projects/project/<project_name> | / | JSON (can be empty list) | / | 
-| **GET** | Suchen nach Projekten mit **User ID** und **Projekt Name** | /projects/user/<user_ID>/project/<project_name> | / | JSON (can be empty list) | / | 
-| **POST** | Einfügen in die DB mit **User ID** und **Projekt Name** | /projects/user/<user_ID>/project/<project_name> | project | JSON with ObjectID | JSON (Status with Error Message) | 
-| **DELETE** <br/> (nur für Admins!) | Löschen von bestimmtem **Projekt** mit bestimmter **User ID** | /projects/remove/user/<user_ID>/project/<project_name> | / | / | / |
+| Methode | Beschreibung | Route | Body | Respond 200 | Respond 400| Respond Body |
+| :-: | --- | --- | :-: | :-: | :-: | :-: |
+| **GET** | mini-Test | /projects/test | / | JSON | / | / |
+| **GET** | mini-Test | /projects/testfilldb | / | JSON | / |  / |
+| **GET** | mini-Test | /projects/testdb| / | JSON | / |  / |
+| **GET** | Alle Projekte von allen Usern | /projects/all | / | JSON (can be empty list) | / | ```json  ```|
+| **GET** | Suchen nach Usern mit **User ID** |user/<user_ID>/allprojects| / | JSON (can be empty list) | / |  / |
+| **GET** | Suchen nach Projekten mit **User ID** |user/<user_ID>/allprojects| / | JSON (can be empty list) | / |  / |
+| **GET** | Suchen nach Projekten mit **Projekt Name** | /projects/project/<project_name> | / | JSON (can be empty list) | / |  / |
+| **GET** | Suchen nach Projekten mit **User ID** und **Projekt Name** | /projects/user/<user_ID>/project/<project_name> | / | JSON (can be empty list) | / |  / |
+| **POST** | Einfügen in die DB mit **User ID** und **Projekt Name** | /projects/user/<user_ID>/project/<project_name> | project | JSON with ObjectID | JSON (Status with Error Message) |  / |
+| **DELETE** <br/> (nur für Admins!) | Löschen von bestimmtem **Projekt** mit bestimmter **User ID** | /projects/remove/user/<user_ID>/project/<project_name> | / | / | / | / |
 
 <br/> 
