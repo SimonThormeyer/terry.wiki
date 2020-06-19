@@ -144,7 +144,9 @@
 <!-- Beschreibung-->
 <td><pre>mini-Test </pre></td>
 <!-- Route-->
-<td><pre>/projects/all OPTIONAL /projects/all?offset=10&limit=10&contains="string to filter the results"</pre></td>
+<td><pre>/projects/all </pre>
+<pre>OPTIONAL </pre>
+<pre>/projects/all?offset=10&limit=10&contains="string to filter the results"</pre></td>
 <!--Respond Body-->
 <td><pre>
 
