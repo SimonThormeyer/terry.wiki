@@ -41,14 +41,36 @@
 
 <br/> 
 
+
+
+
+
 <table>
 <tr>
+
 <th>
-Status
+Methode
+</th>
+
+<th>
+Beschreibung
 </th>
 <th>
-Response
+Route
 </th>
+<th>
+Body
+</th>
+<th>
+Respond 200
+</th>
+<th>
+Respond 400
+</th>
+<th>
+Respond Body
+</th>
+
 </tr>
 
 <tr>
