@@ -39,61 +39,61 @@
 <!-- 1.Row mini-Test -->
 <tr>
 <!-- Methode-->
-<td><pre>**GET**</pre></td>
+<td>**GET**</td>
 <!-- Beschreibung-->
-<td><pre>mini-Test </pre></td>
+<td>mini-Test </td>
 <!-- Route-->
-<td><pre>/projects/test</pre></td>
+<td>/projects/test</td>
 <!--Respond Body-->
-<td><pre>
+<td>
 
 ```yaml
   {'Res': 'Test was successful!'}
 ```
 
-</pre></td>
+</td>
 <!--Respond 200-->
-<td><pre>JSON</pre></td>
+<td>JSON</td>
 <!--Respond 400-->
-<td><pre>  </pre></td>
+<td>  </td>
 <!--Request Body-->
-<td><pre>  </pre></td>
+<td>  </td>
 </tr>
 
 <!-- 2.Row mini-Test -->
 <tr>
 <!-- Methode-->
-<td><pre>**GET**</pre></td>
+<td>**GET**</td>
 <!-- Beschreibung-->
-<td><pre>mini-Test </pre></td>
+<td>mini-Test </td>
 <!-- Route-->
-<td><pre>/projects/testfilldb</pre></td>
+<td>/projects/testfilldb</td>
 <!--Respond Body-->
-<td><pre>
+<td>
 
 ```yaml
   {'Res': 'DBTest was successful!'}
 ```
 
-</pre></td>
+</td>
 <!--Respond 200-->
-<td><pre>JSON</pre></td>
+<td>JSON</td>
 <!--Respond 400-->
-<td><pre>  </pre></td>
+<td></td>
 <!--Request Body-->
-<td><pre>  </pre></td>
+<td></td>
 </tr>
 
 <!-- 3.Row mini-Test -->
 <tr>
 <!-- Methode-->
-<td><pre>**GET**</pre></td>
+<td>**GET**</td>
 <!-- Beschreibung-->
-<td><pre>mini-Test </pre></td>
+<td>mini-Test </td>
 <!-- Route-->
-<td><pre>/projects/testdb</pre></td>
+<td>/projects/testdb</td>
 <!--Respond Body-->
-<td><pre>
+<td>
 
 ```yaml
   {
@@ -111,31 +111,31 @@
 }
 ```
 
-</pre></td>
+</td>
 <!--Respond 200-->
-<td><pre>JSON</pre></td>
+<td>JSON</td>
 <!--Respond 400-->
-<td><pre>  </pre></td>
+<td></td>
 <!--Request Body-->
-<td><pre>  </pre></td>
+<td></td>
 </tr>
 
 
 <!-- 3.Row Get_all_Projects -->
 <tr>
 <!-- Methode-->
-<td><pre>**GET**</pre></td>
+<td>**GET**</td>
 <!-- Beschreibung-->
-<td><pre>mini-Test </pre></td>
+<td>mini-Test </td>
 <!-- Route-->
-<td><pre>/projects/all </pre>
-OPTIONAL </pre>
-/projects/all?offset=10</pre>
+<td>/projects/all 
+OPTIONAL 
+/projects/all?offset=10
 &limit=10</pre>
 &contains="string"</pre>
 </td>
 <!--Respond Body-->
-<td><pre>
+<td>
 
 ```yaml
   {
@@ -180,13 +180,13 @@ OPTIONAL </pre>
 
 ```
 
-</pre></td>
+</td>
 <!--Respond 200-->
-<td><pre>JSON (can be empty list)</pre></td>
+<td>JSON (can be empty list)</td>
 <!--Respond 400-->
-<td><pre>  </pre></td>
+<td></td>
 <!--Request Body-->
-<td><pre></pre></td>
+<td></td>
 </tr>
 
 <br/> 
