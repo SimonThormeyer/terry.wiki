@@ -144,7 +144,7 @@
 <!-- Beschreibung-->
 <td><pre>mini-Test </pre></td>
 <!-- Route-->
-<td><pre>/projects/all</pre></td>
+<td><pre>/projects/all OPTIONAL /projects/all?offset=10&limit=10&contains="string to filter the results"</pre></td>
 <!--Respond Body-->
 <td><pre>
 
@@ -182,7 +182,7 @@
   "amount_of_projects": "4",
   "offset": "10",
   "limit": "10",
-  "contains" : "String to filter the "
+  "contains" : "String to filter the results"
   "first": "hyperlink to the first elements"
   "next": "hyperlink to the next 10 - will be reference to itself when amount is lower then the limit",
   "previous": "hyperlink to the previous 10 - will be reference to itself when amount is lower then the limit or its the first site"
