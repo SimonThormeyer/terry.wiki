@@ -171,8 +171,8 @@ OPTIONAL
   "items_count": "4",
   "offset": "10",
   "limit": "10",
-  "contains" : "String to filter the results"
-  "first": "hyperlink to the first elements"
+  "contains" : "String to filter the results",
+  "first": "hyperlink to the first elements",
   "next": "hyperlink to the next 10 - will be reference to itself when amount is lower then the limit",
   "previous": "hyperlink to the previous 10 - will be reference to itself when amount is lower then the limit or its the first site"
 
