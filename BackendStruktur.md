@@ -31,7 +31,7 @@
 | **GET** | mini-Test | /projects/test | / | JSON | / | / |
 | **GET** | mini-Test | /projects/testfilldb | / | JSON | / |  / |
 | **GET** | mini-Test | /projects/testdb| / | JSON | / |  / |
-| **GET** | Alle Projekte von allen Usern | /projects/all | / | JSON (can be empty list) | / | <pre lang="json">{<br>  {"id": 10,"username": "alanpartridge","email": "alan@alan.com","password_hash": "$2a$10$uhUIUmVWVnrBWx9rrDWhS.CPCWCZsyqqa8./whhfzBZydX7yvahHS","password_salt": "$2a$10$uhUIUmVWVnrBWx9rrDWhS.","created_at": "2015-02-14T20:45:26.433Z","updated_at": "2015-02-14T20:45:26.540Z"}<br>}|
+| **GET** | Alle Projekte von allen Usern | /projects/all | / | JSON (can be empty list) | / | |
 | **GET** | Suchen nach Usern mit **User ID** |user/<user_ID>/allprojects| / | JSON (can be empty list) | / |  / |
 | **GET** | Suchen nach Projekten mit **User ID** |user/<user_ID>/allprojects| / | JSON (can be empty list) | / |  / |
 | **GET** | Suchen nach Projekten mit **Projekt Name** | /projects/project/<project_name> | / | JSON (can be empty list) | / |  / |
@@ -47,7 +47,7 @@
 
 <table>
 <tr> 
-<th> Methode </th> <th>Beschreibung</th><th>Route</th><th>Respond Body</th><th>Respond 200</th><th>Respond 400</th><th>Request Body</th>
+<th> Methode </th> <th>Beschreibung</th> <th>Route</th> <th>Respond Body</th> <th>Respond 200</th> <th>Respond 400</th> <th>Request Body</th>
 </tr>
 
 <!-- 1.Row mini-Test -->
@@ -66,7 +66,6 @@
 ```
 
 </pre></td>
-</tr>
 <!--Respond 200-->
 <td><pre>JSON</pre></td>
 <!--Respond 400-->
@@ -82,7 +81,7 @@
 <!-- Beschreibung-->
 <td><pre>mini-Test </pre></td>
 <!-- Route-->
-<td><pre>/projects/test</pre></td>
+<td><pre>/projects/testfilldb</pre></td>
 <!--Respond Body-->
 <td><pre>
 
@@ -97,7 +96,6 @@
 <td><pre>  </pre></td>
 <!--Request Body-->
 <td><pre>  </pre></td>
-</tr>
 </tr>
 
 <!-- 3.Row mini-Test -->
@@ -194,7 +192,6 @@
 ```
 
 </pre></td>
-</tr>
 <!--Respond 200-->
 <td><pre>JSON (can be empty list)</pre></td>
 <!--Respond 400-->
