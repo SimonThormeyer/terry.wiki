@@ -181,7 +181,7 @@
     }, 
     ...
   ],
-  "amount_of_projects": "4",
+  "items_count": "4",
   "offset": "10",
   "limit": "10",
   "contains" : "String to filter the results"
