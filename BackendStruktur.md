@@ -105,7 +105,7 @@
 <!-- Beschreibung-->
 <td><pre>mini-Test </pre></td>
 <!-- Route-->
-<td><pre>/projects/test</pre></td>
+<td><pre>/projects/testdb</pre></td>
 <!--Respond Body-->
 <td><pre>
 
