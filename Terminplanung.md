@@ -1,7 +1,7 @@
 # Kommende Termine:
 
 * _Montag, 22.6. : 14 Uhr_ / **SCRUM-Meeting** / Google-Hangouts
-* _Donnerstag, 25.6.: 10 Uhr_ / **SCRUM-Meeting** / Google Hangouts
+* _Mittwoch, 24.6.: 10 Uhr_ / **SCRUM-Meeting** / Google Hangouts
 * _Freitag, 26.6.: 10-13 Uhr_ / **Sprint-Planung + Dozentenbesprechung** / Google-Hangouts und JITSI
 * _Montag, 29.6. : 14 Uhr_ / **SCRUM-Meeting** / Google-Hangouts
 * _Donnerstag, 2.7.: 10 Uhr_ / **SCRUM-Meeting** / Google Hangouts
