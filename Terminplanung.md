@@ -1,14 +1,22 @@
 # Kommende Termine:
 
-* _Montag, 22.6. : 14 Uhr_ / **SCRUM-Meeting** / Google-Hangouts
-* _Mittwoch, 24.6.: 10 Uhr_ / **SCRUM-Meeting** / Google Hangouts
 * _Freitag, 26.6.: 10-13 Uhr_ / **Sprint-Planung + Dozentenbesprechung** / Google-Hangouts und JITSI
-* _Montag, 29.6. : 14 Uhr_ / **SCRUM-Meeting** / Google-Hangouts
-* _Donnerstag, 2.7.: 10 Uhr_ / **SCRUM-Meeting** / Google Hangouts
-* _Freitag, 3.7.: 10-13 Uhr_ / **Sprint-Planung + Dozentenbesprechung** / Google-Hangouts und JITSI
+* _Montag, 29.6. : 14 Uhr_ / **SCRUM-Meeting** / Google-Hangouts oder ZOOM
+* _Donnerstag, 2.7.: 10 Uhr_ / **SCRUM-Meeting** / Google Hangouts oder ZOOM
+* _Freitag, 3.7.: 10-13 Uhr_ / **Sprint-Planung + Dozentenbesprechung** / Google-Hangouts oder ZOOM und JITSI
 
 * _Sonntag, 5.7.: 18 Uhr_ / **Abschluss des 3. Meilensteins** / Veröffentlichung der Version 0.2.0 und Deadline für die Implementierung aller Features
+
 ------------------------
+
+* _Montag, 6.7.: 14 Uhr_ / **SCRUM-Meeting** / Google-Hangouts oder ZOOM
+* _Mittwoch, 8.7.: 10 Uhr_ / **SCRUM-Meeting** / Google Hangouts oder ZOOM
+* _Freitag, 10.7.: 10-13 Uhr_ / **Sprint-Planung + Dozentenbesprechung** / Google-Hangouts oder ZOOM und JITSI
+* _Montag, 13.7.: 14 Uhr_ / **SCRUM-Meeting** / Google-Hangouts oder ZOOM
+* _Mittwoch, 15.7.: 10 Uhr_ / **SCRUM-Meeting** / Google Hangouts oder ZOOM
+
+--------------------------
+
 * _Freitag, 17.7.: 12:30-13:30 Uhr_ / **Abschlusspräsentation** / JITSI oder Raum D-E17
 
 ## Daily SCRUMs:
