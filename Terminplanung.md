@@ -1,7 +1,5 @@
 # Kommende Termine:
 
-* _Freitag, 26.6.: 10-13 Uhr_ / **Sprint-Planung + Dozentenbesprechung** / Google-Hangouts und JITSI
-* _Montag, 29.6. : 14 Uhr_ / **SCRUM-Meeting** / Google-Hangouts oder ZOOM
 * _Donnerstag, 2.7.: 10 Uhr_ / **SCRUM-Meeting** / Google Hangouts oder ZOOM
 * _Freitag, 3.7.: 10-13 Uhr_ / **Sprint-Planung + Dozentenbesprechung** / Google-Hangouts oder ZOOM und JITSI
 
@@ -40,4 +38,4 @@
 * **Bis 28.6.: 6. Sprint** → Multitracking & Dots Looper
 * **Bis 5.7.: 7. Sprint** → Implementierung der letzten Features / **dritter Meilenstein**
 * **Bis 12.7.: 8. Sprint** → Bugfixing und Deployment (keine neuen Features)
-* **Bis 17.7.: Finalisierung der Abgabe** → Abschluss-Präsentation
+* **Bis 17.7.: Finalisierung der Abgabe** → Abschluss-Präsentation / **vierter Meilenstein**
