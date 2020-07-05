@@ -1,9 +1,6 @@
 # Kommende Termine:
 
-* _Donnerstag, 2.7.: 10 Uhr_ / **SCRUM-Meeting** / Google Hangouts oder ZOOM
-* _Freitag, 3.7.: 10-13 Uhr_ / **Sprint-Planung + Dozentenbesprechung** / Google-Hangouts oder ZOOM und JITSI
-
-* _Sonntag, 5.7.: 18 Uhr_ / **Abschluss des 3. Meilensteins** / Veröffentlichung der Version 0.2.0 und Deadline für die Implementierung aller Features
+* _Montag, 6.7.: 18 Uhr_ / **Abschluss des 3. Meilensteins** / Veröffentlichung der Version 0.2.0 und Deadline für die Implementierung aller Features
 
 ------------------------
 
