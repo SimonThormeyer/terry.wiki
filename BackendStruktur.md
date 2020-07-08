@@ -1,13 +1,12 @@
 # Verwendete Tools:
 
-| Funktion | Tools & Frameworks | Anmerkungen |
-| --- | --- | :-: |
-| Datenbank | MongoDB | [Python & MongoDB](https://www.w3schools.com/python/python_mongodb_getstarted.asp) |
-| Container | Docker | / |
-| JS-Server | Node.js | / |
-| Backend-Server | Flask | / |
-| Tests | Unit-Tests mit Github Actions | / |
-| Speicherung | Tonejs/Midi | [to JSON](http://tonejs.github.io/Midi/) | 
+| Funktion | Tools & Frameworks |
+| --- | --- | 
+| Container | Docker | 
+| Backend-Server | Flask | 
+| Datenbank | MongoDB |
+| Schema | (Flask-) Marshmallow | 
+| allow cross domain requests | CORS |
 
 <br/>
 
@@ -39,7 +38,7 @@
 <!-- 1.Row mini-Test -->
 <tr>
 <!-- Methode-->
-<td>**GET**</td>
+<td>GET</td>
 <!-- Beschreibung-->
 <td>mini-Test </td>
 <!-- Route-->
@@ -63,7 +62,7 @@
 <!-- 2.Row mini-Test -->
 <tr>
 <!-- Methode-->
-<td>**GET**</td>
+<td>GET</td>
 <!-- Beschreibung-->
 <td>mini-Test </td>
 <!-- Route-->
@@ -87,7 +86,7 @@
 <!-- 3.Row mini-Test -->
 <tr>
 <!-- Methode-->
-<td>**GET**</td>
+<td>GET</td>
 <!-- Beschreibung-->
 <td>mini-Test </td>
 <!-- Route-->
@@ -124,7 +123,7 @@
 <!-- 3.Row Get_all_Projects -->
 <tr>
 <!-- Methode-->
-<td>**GET**</td>
+<td>GET</td>
 <!-- Beschreibung-->
 <td>mini-Test </td>
 <!-- Route-->
@@ -192,7 +191,7 @@ OPTIONAL
 <!-- 5.Row Get_all_Projects_from_one_user -->
 <tr>
 <!-- Methode-->
-<td>**GET**</td>
+<td>GET</td>
 <!-- Beschreibung-->
 <td>Suchen nach Usern mit User ID </td>
 <!-- Route-->
@@ -251,21 +250,5 @@ OPTIONAL
 <td></td>
 </tr>
 
-<br/> 
- 
-| Methode | Beschreibung | Route | Body | Respond 200 | Respond 400| Respond Body |
-| :-: | --- | --- | :-: | :-: | :-: | :-: |
-| **GET** | mini-Test | /projects/test | / | JSON | / | / |
-| **GET** | mini-Test | /projects/testfilldb | / | JSON | / |  / |
-| **GET** | mini-Test | /projects/testdb| / | JSON | / |  / |
-| **GET** | Alle Projekte von allen Usern | /projects/all | / | JSON (can be empty list) | / | |
-| **GET** | Suchen nach Usern mit **User ID** |/projects/user/<user_ID>| / | JSON (can be empty list) | / |  / |
-| **GET** | Suchen nach Projekten mit **User ID** |/projects/user/<user_ID>/allprojects| / | JSON (can be empty list) | / |  / |
-| **GET** | Suchen nach Projekten mit **Projekt Name** | /projects/project/<project_name> | / | JSON (can be empty list) | / |  / |
-| **GET** | Suchen nach Projekten mit **User ID** und **Projekt Name** | /projects/user/<user_ID>/project/<project_name> | / | JSON (can be empty list) | / |  / |
-| **POST** | Einfügen in die DB mit **User ID** und **Projekt Name** | /projects/user/<user_ID>/project/<project_name> | project | JSON with ObjectID | JSON (Status with Error Message) |  / |
-| **DELETE** <br/> (nur für Admins!) | Löschen von bestimmtem **Projekt** mit bestimmter **User ID** | /projects/remove/user/<user_ID>/project/<project_name> | / | / | / | / |
-
-<br/> 
 
 </table>
