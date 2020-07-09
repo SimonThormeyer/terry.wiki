@@ -3,7 +3,7 @@
 | Funktion | Tool & Framework | 
 | --- | --- | 
 | Container | Docker | 
-| OS | node:12 | 
+| Docker-OS | node:12 | 
 | Musical Content | Tone.js | 
 | Visual Content | React.js & Three.js | 
 | Package Manager | yarn |
