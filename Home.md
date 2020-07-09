@@ -17,8 +17,8 @@
 
 ### Code-Definitionen
 
-* [Frontend-Struktur](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/FrontendStruktur)
-* [Backend-Struktur](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/BackendStruktur)
+* [Frontend-Struktur](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/Frontend-Struktur)
+* [Backend-Struktur](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/Backend-Struktur)
 * [Global State](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/Global-State)
 * [Looper](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/Looper)
 * [Docker Cheatsheet](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/Docker-Cheatsheet)
