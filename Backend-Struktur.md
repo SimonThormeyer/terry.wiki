@@ -3,7 +3,7 @@
 | Funktion | Tools & Frameworks |
 | --- | --- | 
 | Container | Docker | 
-| OS | python:3.7 | 
+| Docker-OS | python:3.7 | 
 | Backend-Server | Flask | 
 | Datenbank | MongoDB |
 | Schema | (Flask-) Marshmallow | 
