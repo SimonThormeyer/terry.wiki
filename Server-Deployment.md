@@ -2,7 +2,7 @@
 
 | Funktion | Tools & Frameworks |
 | --- | --- | 
-| Container | Docker | 
+| Build | Docker-Compose | 
 | OS | Ubuntu:16.04 | 
 | Server | Apache2 | 
 | Proxy | Reverse Proxy |
