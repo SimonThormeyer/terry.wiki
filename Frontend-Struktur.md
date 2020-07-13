@@ -19,3 +19,12 @@
 The way we decided to manage information that needs to be shared between components   
 
 [Wiki Global State](https://github.com/SimonThormeyer/beuthSoundGroup/wiki/Global-State)
+
+## UI Layout  
+* Loop - start/end a new loop
+* Random notes - play random tones and create random dot movement
+* Record - record the created music
+* Mixer - change the volume of the different canvases
+* Open Project - open a project from the database
+* Save Project - save the project into the database and get a share link
+* Help - open a help dialog 
