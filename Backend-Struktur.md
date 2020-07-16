@@ -128,11 +128,7 @@
 <!-- Beschreibung-->
 <td>mini-Test </td>
 <!-- Route-->
-<td>/projects/all 
-OPTIONAL 
-/projects/all?offset=10
-&limit=10</pre>
-&contains="string"</pre>
+<td>/projects/all
 </td>
 <!--Respond Body-->
 <td>
@@ -168,14 +164,7 @@ OPTIONAL
     }, 
     ...
   ],
-  "items_count": "4",
-  "offset": "10",
-  "limit": "10",
-  "contains" : "String to filter the results",
-  "first": "hyperlink to the first elements",
-  "next": "hyperlink to the next 10 - will be reference to itself when amount is lower then the limit",
-  "previous": "hyperlink to the previous 10 - will be reference to itself when amount is lower then the limit or its the first site"
-
+  "items_count": "4"
 }
 
 ```
@@ -196,10 +185,7 @@ OPTIONAL
 <!-- Beschreibung-->
 <td>Suchen nach Usern mit User ID </td>
 <!-- Route-->
-<td>/projects/user/<user_ID>/allprojects 
-OPTIONAL 
-/projects/all?offset=10
-&limit=10
+<td>/projects/user/<user_ID>/allprojects
 </td>
 <!--Respond Body-->
 <td>
